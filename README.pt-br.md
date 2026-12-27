@@ -18,7 +18,7 @@
 ### 🚀 Sobre Mim & Áreas de Atuação
 
 * 🏢 **Fundador & Criador:** [ALRI Group](https://github.com/alrigroup/)
-* 🌐 **Portfólio & Projetos:** [alexsanderalri.alrigroup.com](https://alexsanderalri.alrigroup.com/)
+* 🌐 **Portfólio & Projetos:** [alexsanderalri.alri.dev](https://alexsanderalri.alri.dev/)
 * ⚙️ **Desenvolvimento Back-end:** Sistemas escaláveis, APIs e arquiteturas robustas.
 * 🛡️ **Segurança Cibernética:** Consultor de segurança & Bug Bounty hunter (+50 vulnerabilidades reportadas).
 * 💻 **Desenvolvimento Front-end & Cliente:** Aplicações web e softwares nativos.
@@ -36,12 +36,12 @@
   <tr>
     <td><img src="https://raw.githubusercontent.com/github/explore/main/topics/assembly/assembly.png" alt="Assembly" width="65" height="65"/></td>
     <td><img src="https://skillicons.dev/icons?i=c" alt="C" width="65" height="65"/></td>
-    <td><img src="https://techstack-generator.vercel.app/cpp-icon.svg" alt="C++" width="65" height="65"/></td>
+    <td><img src="https://skillicons.dev/icons?i=cpp" alt="C++" width="65" height="65"/></td>
     <td><img src="https://skillicons.dev/icons?i=rust" alt="Rust" width="65" height="65"/></td>
     <td><img src="https://skillicons.dev/icons?i=go" alt="Go" width="65" height="65"/></td>
-    <td><img src="https://techstack-generator.vercel.app/python-icon.svg" alt="Python" width="65" height="65"/></td>
-    <td><img src="https://techstack-generator.vercel.app/java-icon.svg" alt="Java" width="65" height="65"/></td>
-    <td><img src="https://techstack-generator.vercel.app/js-icon.svg" alt="JavaScript" width="65" height="65"/></td>
+    <td><img src="https://skillicons.dev/icons?i=py" alt="Python" width="65" height="65"/></td>
+    <td><img src="https://skillicons.dev/icons?i=java" alt="Java" width="65" height="65"/></td>
+    <td><img src="https://skillicons.dev/icons?i=js" alt="JavaScript" width="65" height="65"/></td>
   </tr>
 </table>
 
@@ -49,9 +49,9 @@
 <table>
   <tr>
     <td><img src="https://skillicons.dev/icons?i=nodejs" alt="NodeJS" width="65" height="65"/></td>
-    <td><img src="https://techstack-generator.vercel.app/react-icon.svg" alt="React" width="65" height="65"/></td>
+    <td><img src="https://skillicons.dev/icons?i=react" alt="React" width="65" height="65"/></td>
     <td><img src="https://skillicons.dev/icons?i=nextjs" alt="Next JS" width="65" height="65"/></td>
-    <td><img src="https://techstack-generator.vercel.app/mysql-icon.svg" alt="SQL" width="65" height="65"/></td>
+    <td><img src="https://skillicons.dev/icons?i=mysql" alt="SQL" width="65" height="65"/></td>
     <td><img src="https://skillicons.dev/icons?i=html" alt="HTML5" width="65" height="65"/></td>
     <td><img src="https://skillicons.dev/icons?i=css" alt="CSS3" width="65" height="65"/></td>
     <td><img src="https://skillicons.dev/icons?i=bootstrap" alt="Bootstrap" width="65" height="65"/></td>
@@ -64,7 +64,7 @@
     <td><img src="https://skillicons.dev/icons?i=linux" alt="Linux" width="65" height="65"/></td>
     <td><img src="https://raw.githubusercontent.com/github/explore/main/topics/android/android.png" alt="Android" width="65" height="65"/></td>
     <td><img src="https://skillicons.dev/icons?i=git" alt="Git" width="65" height="65"/></td>
-    <td><img src="https://techstack-generator.vercel.app/github-icon.svg" alt="GitHub" width="65" height="65"/></td>
+    <td><img src="https://skillicons.dev/icons?i=github" alt="GitHub" width="65" height="65"/></td>
   </tr>
 </table>
 
@@ -117,7 +117,7 @@
 
 <div align="center">
 
-[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-FF0000?style=for-the-badge&logo=google-chrome&logoColor=white)](https://alexsanderalri.alrigroup.com/)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-FF0000?style=for-the-badge&logo=google-chrome&logoColor=white)](https://alexsanderalri.alri.dev/)
 [![GitHub](https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github&logoColor=white)](https://github.com/alexsanderalri)
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://www.instagram.com/alexsanderalri)
 [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@alexsanderalri)

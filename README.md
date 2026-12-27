@@ -1,126 +1,85 @@
 <div align="right">
-  <a href="./README.md"><img alt="English" src="https://img.shields.io/badge/%F0%9F%87%BA%F0%9F%87%B8%20English-FF0000?style=for-the-badge" /></a>
-  <a href="./README.pt-br.md"><img alt="Português" src="https://img.shields.io/badge/%F0%9F%87%A7%F0%9F%87%B7%20Portugu%C3%AAs-1e293b?style=for-the-badge" /></a>
+  <a href="./README.md"><img alt="English" src="https://img.shields.io/badge/EN-E11D48?style=flat-square" /></a>
+  <a href="./README.pt-br.md"><img alt="Português" src="https://img.shields.io/badge/PT--BR-1E293B?style=flat-square" /></a>
 </div>
 
 <div align="center">
-  <h1>Hi there! 👋 I'm Alexsander (Alex AR)</h1>
-  
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=FF0000&center=true&vCenter=true&width=550&lines=Full+Stack+Developer;Founder+of+ALRI+GROUP;Cyber+Security;System+Developer" alt="Typing SVG" />
-  </a>
+  <h1>Alexsander Alri <sub>(Alex AR)</sub></h1>
+  <p><strong>Computer Science Student · Systems & Full-Stack Developer · Security Researcher</strong></p>
+  <p>Founder of <a href="https://github.com/alrigroup/">ALRI Group</a> · Brazil 🇧🇷</p>
 
-  <p>Computer Science student, Developer, and Cyber Security Researcher from Brazil 🇧🇷</p>
+  <p>
+    <a href="https://alexsanderalri.alri.dev/"><img src="https://img.shields.io/badge/Portfolio-E11D48?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" /></a>
+    <a href="mailto:alexsanderalri@alrigroup.com"><img src="https://img.shields.io/badge/Email-1E293B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+    <a href="https://github.com/alrigroup"><img src="https://img.shields.io/badge/ALRI_Group-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="ALRI Group" /></a>
+    <a href="https://www.instagram.com/alexsanderalri"><img src="https://img.shields.io/badge/Instagram-1E293B?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+    <a href="https://www.tiktok.com/@alexsanderalri"><img src="https://img.shields.io/badge/TikTok-1E293B?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" /></a>
+  </p>
 </div>
 
 ---
 
-### 🚀 About Me & What I Do
+### About
 
-* 🏢 **Founder & Creator:** [ALRI Group](https://github.com/alrigroup/)
-* 🌐 **Portfolio & Projects:** [alexsanderalri.alrigroup.com](https://alexsanderalri.alrigroup.com/)
-* ⚙️ **Back-end Development:** Scalable systems, APIs, and robust architectures.
-* 🛡️ **Cyber Security:** Security consultant & Bug Bounty hunter (+50 vulnerabilities reported).
-* 💻 **Front-end & Client Development:** Web applications and native software.
-* ⚙️ **System Development:** Custom tech solutions from software architecture down to hardware-level integration.
-* 🎮 **Game Development:** Game logic, mechanics, and engine-level development.
-* 🛠️ **Modding & Reverse Engineering:** Low-level modifications, Samsung/Android root solutions, and security analysis.
-* 🗣️ **Languages:** Portuguese (Native), English (C2 / Fluent).
+I build reliable software from low-level systems to modern web applications, with a strong focus on **security** and **performance**.
+
+- **Founder & Lead:** [ALRI Group](https://github.com/alrigroup/) — software engineering, systems, and custom tech solutions.
+- **Cyber Security:** Bug bounty hunter & security researcher (**50+ vulnerabilities reported**), reverse engineering, and Android/Samsung low-level research.
+- **Engineering:** Full-stack web platforms, native software, APIs, and hardware-adjacent systems.
+- **Languages:** Portuguese (Native) · English (C2 / Fluent).
 
 ---
 
-### 🛠️ Technologies & Stack
+### Featured Work
 
-<p><strong>Languages:</strong></p>
-<table>
-  <tr>
-    <td><img src="https://raw.githubusercontent.com/github/explore/main/topics/assembly/assembly.png" alt="Assembly" width="65" height="65"/></td>
-    <td><img src="https://skillicons.dev/icons?i=c" alt="C" width="65" height="65"/></td>
-    <td><img src="https://techstack-generator.vercel.app/cpp-icon.svg" alt="C++" width="65" height="65"/></td>
-    <td><img src="https://skillicons.dev/icons?i=rust" alt="Rust" width="65" height="65"/></td>
-    <td><img src="https://skillicons.dev/icons?i=go" alt="Go" width="65" height="65"/></td>
-    <td><img src="https://techstack-generator.vercel.app/python-icon.svg" alt="Python" width="65" height="65"/></td>
-    <td><img src="https://techstack-generator.vercel.app/java-icon.svg" alt="Java" width="65" height="65"/></td>
-    <td><img src="https://techstack-generator.vercel.app/js-icon.svg" alt="JavaScript" width="65" height="65"/></td>
-  </tr>
-</table>
+- **[ALRI Group](https://github.com/alrigroup/)** — Organization housing software, security research, and engineering projects.
+- **[alexsanderalri.alri.dev](https://alexsanderalri.alri.dev/)** — Personal portfolio with selected case studies, projects, and contact details.
 
-<p><strong>Web & Ecosystem:</strong></p>
-<table>
-  <tr>
-    <td><img src="https://skillicons.dev/icons?i=nodejs" alt="NodeJS" width="65" height="65"/></td>
-    <td><img src="https://techstack-generator.vercel.app/react-icon.svg" alt="React" width="65" height="65"/></td>
-    <td><img src="https://skillicons.dev/icons?i=nextjs" alt="Next JS" width="65" height="65"/></td>
-    <td><img src="https://techstack-generator.vercel.app/mysql-icon.svg" alt="SQL" width="65" height="65"/></td>
-    <td><img src="https://skillicons.dev/icons?i=html" alt="HTML5" width="65" height="65"/></td>
-    <td><img src="https://skillicons.dev/icons?i=css" alt="CSS3" width="65" height="65"/></td>
-    <td><img src="https://skillicons.dev/icons?i=bootstrap" alt="Bootstrap" width="65" height="65"/></td>
-  </tr>
-</table>
-
-<p><strong>Environments & Tools:</strong></p>
-<table>
-  <tr>
-    <td><img src="https://skillicons.dev/icons?i=linux" alt="Linux" width="65" height="65"/></td>
-    <td><img src="https://raw.githubusercontent.com/github/explore/main/topics/android/android.png" alt="Android" width="65" height="65"/></td>
-    <td><img src="https://skillicons.dev/icons?i=git" alt="Git" width="65" height="65"/></td>
-    <td><img src="https://techstack-generator.vercel.app/github-icon.svg" alt="GitHub" width="65" height="65"/></td>
-  </tr>
-</table>
+<!-- Add 2–4 pinned public repositories here once ready -->
 
 ---
 
-### 📊 GitHub Activity & Metrics
+### Tech Stack
+
+**Languages**
+<p>
+  <img src="https://raw.githubusercontent.com/github/explore/main/topics/assembly/assembly.png" alt="Assembly" height="42" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,rust,go,py,java,js&theme=dark&perline=8" alt="Languages" height="42" />
+</p>
+
+**Web & Data**
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,react,nextjs,mysql,html,css,bootstrap&theme=dark&perline=8" alt="Web & Data" height="42" />
+</p>
+
+**Systems & Tools**
+<p>
+  <img src="https://skillicons.dev/icons?i=linux,androidstudio,git,github&theme=dark&perline=8" alt="Systems & Tools" height="42" />
+</p>
+
+---
+
+### GitHub Activity
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=alexsanderalri&background=0D1117&border=FF0000&stroke=30363D&ring=FF0000&fire=FF0000&currStreakNum=FF0000&sideNums=F0F6FC&currStreakLabel=FF0000&sideLabels=8B949E&dates=8B949E&hide_border=true&locale=en" alt="GitHub streak" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=alexsanderalri&bg_color=0D1117&title_color=E11D48&text_color=E2E8F0&icon_color=E11D48&hide_border=true&count_private=true" alt="GitHub Stats" />
+  <img height="165" src="https://streak-stats.demolab.com?user=alexsanderalri&background=0D1117&stroke=1E293B&ring=E11D48&fire=E11D48&currStreakNum=E11D48&sideNums=E2E8F0&currStreakLabel=E11D48&sideLabels=94A3B8&dates=94A3B8&hide_border=true&locale=en" alt="GitHub Streak" />
 </div>
 
 <br>
-
-<div align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=alexsanderalri&bg_color=0D1117&title_color=FF0000&text_color=F0F6FC&icon_color=FF0000&border_color=FF0000&hide_border=true&count_private=true" alt="GitHub stats" />
-</div>
-
-<br>
-
-<div align="center">
-  <!-- Visitor Counter -->
-  <img src="https://komarev.com/ghpvc/?username=alexsanderalri&label=Profile%20Views&color=FF0000&style=for-the-badge&logo=eye" alt="Profile Views" />
-  <br>
-  <sub>Counting views since September 7, 2026</sub>
-</div>
-
----
-
-### 🧊 3D Contribution Landscape
-
-<div align="center">
-  <img src="./profile-3d-contrib/profile-night-view.svg" alt="3D Contribution Graph" width="90%" />
-</div>
-
----
-
-### 🐍 Snake Contribution Graph
 
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/alexsanderalri/alexsanderalri/output/github-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/alexsanderalri/alexsanderalri/output/github-snake.svg" />
-    <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/alexsanderalri/alexsanderalri/output/github-snake.svg" />
+    <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/alexsanderalri/alexsanderalri/output/github-snake.svg" />
   </picture>
 </div>
 
 ---
 
-### 🌐 Connect with Me
-
 <div align="center">
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF0000?style=for-the-badge&logo=google-chrome&logoColor=white)](https://alexsanderalri.alrigroup.com/)
-[![GitHub](https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github&logoColor=white)](https://github.com/alexsanderalri)
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://www.instagram.com/alexsanderalri)
-[![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@alexsanderalri)
-[![Gmail](https://img.shields.io/badge/Gmail-%23D14836.svg?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alexsanderalri@alrigroup.com)
-
+  <img src="https://komarev.com/ghpvc/?username=alexsanderalri&label=Views&color=E11D48&style=flat-square" alt="Profile Views" />
+  <br>
+  <sub>Counting views since September 7, 2026</sub>
 </div>
