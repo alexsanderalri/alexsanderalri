@@ -44,7 +44,7 @@ I build reliable software from low-level systems to modern web applications, wit
 **Languages**
 <p>
   <img src="https://raw.githubusercontent.com/github/explore/main/topics/assembly/assembly.png" alt="Assembly" height="42" />
-  <img src="https://skillicons.dev/icons?i=c,cpp,rust,go,py,java,kotlin,js,ts,lua,bash&theme=dark&perline=12" alt="Languages" height="42" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,cs,rust,go,py,java,kotlin,js,ts,lua,bash&theme=dark&perline=12" alt="Languages" height="42" />
 </p>
 
 **Web & Data**

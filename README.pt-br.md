@@ -42,7 +42,7 @@ Desenvolvo software confiável de sistemas de baixo nível até aplicações web
 **Linguagens**
 <p>
   <img src="https://raw.githubusercontent.com/github/explore/main/topics/assembly/assembly.png" alt="Assembly" height="42" />
-  <img src="https://skillicons.dev/icons?i=c,cpp,rust,go,py,java,kotlin,js,ts,lua,bash&theme=dark&perline=12" alt="Linguagens" height="42" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,cs,rust,go,py,java,kotlin,js,ts,lua,bash&theme=dark&perline=12" alt="Linguagens" height="42" />
 </p>
 
 **Web & Dados**
